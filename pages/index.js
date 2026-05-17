@@ -70,7 +70,7 @@ export default function Home() {
       <div className="stats-bar">
         <div className="stats-bar-inner">
           <div className="stat-item"><h3>20+</h3><p>سنة خبرة</p></div>
-          <div className="stat-item"><h3>10%</h3><p>مقدم Creek View</p></div>
+          <div className="stat-item"><h3>2.5%</h3><p>مقدم Creek View</p></div>
           <div className="stat-item"><h3>14 سنة</h3><p>أقساط مريحة</p></div>
           <div className="stat-item"><h3>4</h3><p>مشاريع متميزة</p></div>
         </div>
@@ -128,7 +128,7 @@ export default function Home() {
             <div className="project-card-body">
               <h2>Creek View East</h2>
               <div className="payment-pills">
-                <span className="payment-pill">مقدم 10%</span>
+                <span className="payment-pill">مقدم 2.5%</span>
                 <span className="payment-pill">سداد 14 سنة</span>
               </div>
               <p>
@@ -138,7 +138,7 @@ export default function Home() {
               <ul className="highlight-list">
                 <li>موقع مميز — دقيقة واحدة من طريق السويس</li>
                 <li>وحدات ذكية بتصميمات عصرية فريدة</li>
-                <li>مقدم 10% فقط مع سداد يصل لـ 14 سنة</li>
+                <li>مقدم 2.5% فقط مع سداد يصل لـ 14 سنة</li>
                 <li>فلسفة السعادة المستدامة في كل تفصيلة</li>
               </ul>
               <CtaRow />
